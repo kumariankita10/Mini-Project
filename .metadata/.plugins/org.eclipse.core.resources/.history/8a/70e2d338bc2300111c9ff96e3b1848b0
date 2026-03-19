@@ -1,0 +1,15 @@
+package com.example;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+
+public class DBUtil {
+	public static final String url = "";
+	public static final String uname = "";
+	public static final String pwd = "";
+
+	public static Connection getConnection() throws Exception {
+		return DriverManager.getConnection(url, uname, pwd);
+	}
+
+}

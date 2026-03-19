@@ -1,0 +1,134 @@
+PROJECT NAME: Student Management System (Core Java)
+
+---
+
+1. WHY THIS PROJECT?
+
+I created this project to understand basic Java programming concepts like:
+
+* OOP (Encapsulation, Classes, Objects)
+* Collections (ArrayList)
+* Control statements (switch, loops)
+* User input handling
+
+This project simulates real-world CRUD operations.
+
+---
+
+2. WHY WE USED CLASS (Student)?
+
+The Student class is used to represent a real-world entity.
+
+It contains:
+
+* id
+* name
+* age
+
+We use private variables to achieve encapsulation.
+
+Getter and setter methods are used to access and modify data.
+
+---
+
+3. WHY WE USED ARRAYLIST?
+
+ArrayList is used to store multiple student objects.
+
+Reason:
+
+* Dynamic size (can grow automatically)
+* Easy to add, delete, and iterate data
+
+Example:
+List<Student> list = new ArrayList<>();
+
+---
+
+4. WHY WE USED SERVICE CLASS?
+
+StudentService class is used to separate business logic.
+
+Reason:
+
+* Clean code structure
+* Reusability
+* Follows basic layered architecture
+
+It contains methods:
+
+* addStudent()
+* viewStudents()
+* deleteStudent()
+
+---
+
+5. WHY WE USED SWITCH CASE?
+
+Switch case is used to handle menu-based operations.
+
+Reason:
+
+* Cleaner than multiple if-else
+* Easy to manage multiple options
+
+Example:
+1 → Add student
+2 → View student
+3 → Delete student
+4 → Exit
+
+---
+
+6. WHY WE USED LOOP (while true)?
+
+We used while(true) to keep the program running continuously.
+
+Reason:
+
+* Allows user to perform multiple operations
+* Stops only when user chooses exit
+
+---
+
+7. WHY WE USED SCANNER?
+
+Scanner is used to take input from user.
+
+Example:
+Scanner sc = new Scanner(System.in);
+
+---
+
+8. WHY WE USED toString() METHOD?
+
+toString() method is overridden to print student details.
+
+Without this, object prints memory reference.
+
+---
+
+9. HOW DATA FLOWS IN PROJECT?
+
+User Input → Main Class → Service Class → ArrayList → Output
+
+---
+
+10. WHAT I LEARNED?
+
+* How Java programs work internally
+* How to structure code properly
+* Basic CRUD operations
+* Real-world logic building
+
+---
+
+11. FUTURE IMPROVEMENTS
+
+* Connect with database (JDBC)
+* Convert to web application (Servlet/Spring Boot)
+* Add validation and exception handling
+
+---
+
+END OF FILE
